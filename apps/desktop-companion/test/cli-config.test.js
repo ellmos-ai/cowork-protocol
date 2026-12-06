@@ -29,7 +29,7 @@ test("CLI configuration persists sessions and opens the independent surface by d
   assert.match(config.computerUse.profilePath, /cowork-open-compute-filter\.v1\.json$/);
   assert.deepEqual(config.computerUse.args, [
     "--from",
-    "open-compute[mcp,local,uia] @ git+https://github.com/ellmos-ai/open-compute.git",
+    "open-compute[mcp,local,uia] @ git+https://github.com/open201miles/open-compute.git",
     "open-compute-mcp"
   ]);
 });
