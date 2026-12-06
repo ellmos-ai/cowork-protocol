@@ -3,7 +3,7 @@ import { fileURLToPath } from "node:url";
 
 const DEFAULT_OPEN_COMPUTE_ARGS = Object.freeze([
   "--from",
-  "open-compute[mcp,local,uia] @ git+https://github.com/ellmos-ai/open-compute.git",
+  "open-compute[mcp,local,uia] @ git+https://github.com/open201miles/open-compute.git",
   "open-compute-mcp"
 ]);
 const OPEN_COMPUTE_SAFETY_MODES = new Set(["confirm", "read_only", "allow_all"]);
